@@ -1,0 +1,11 @@
+# No AI training. Search engines and AI search are welcome.
+User-agent: GPTBot
+User-agent: ClaudeBot
+User-agent: Google-Extended
+User-agent: Applebot-Extended
+User-agent: meta-externalagent
+User-agent: Amazonbot
+User-agent: CCBot
+User-agent: MistralAI-Training
+User-agent: Bytespider
+Disallow: /
